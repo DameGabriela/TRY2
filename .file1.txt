@@ -1,1 +1,2 @@
 halo nama saya
+ini setelah di commit
